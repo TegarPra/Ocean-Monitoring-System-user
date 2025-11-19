@@ -1,0 +1,46 @@
+name: web_user
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  google_fonts: ^6.3.1
+  google_generative_ai: ^0.4.3
+  file_picker: ^10.3.2
+  mime: ^2.0.0
+  flutter_markdown: ^0.7.7+1
+  shared_preferences: ^2.3.2
+  url_launcher: ^6.3.2
+  dio: ^5.9.0
+  path_provider: ^2.1.5
+  webview_flutter: ^4.13.0
+  csv: ^6.0.0
+  fl_chart: ^1.1.1
+  http: ^1.5.0
+  permission_handler: ^11.0.1
+  open_file: ^3.3.1
+  flutter_map: ^8.2.2
+  latlong2: ^0.9.1
+  provider: ^6.1.5+1
+  lottie: ^3.3.2
+
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/images/
